@@ -11,6 +11,8 @@ A Claude Code skill for University of Alabama in Huntsville travelers. It helps 
 
 It never submits a form, pays for anything, signs in for you or types a password. You review and submit.
 
+**After your trip:** to file the reimbursement in Kuali (the "Travel Voucher / Receipts" section of your approved form), use the companion skill [uah-travel-voucher-skill](https://github.com/nidhi23aug/uah-travel-voucher-skill). This skill gets the trip approved; that one gets your money back.
+
 This is a personal project, not an official UAH tool. UAH Business Services and the UAH Travel Guidelines have the final say.
 
 ## Install
